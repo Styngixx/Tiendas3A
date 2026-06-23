@@ -25,8 +25,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // 🟢 1. Verificar si se subió un archivo (el campo se llama 'imagen' en $_FILES)
     if (isset($_FILES['imagen']) && $_FILES['imagen']['error'] === UPLOAD_ERR_OK) {
         
-        // Usa rtrim para asegurar que no haya un doble slash y apunta directo a la carpeta Image
-        $directorio_destino = rtrim($_SERVER['DOCUMENT_ROOT'], '/') . "/Image/";
+        // __DIR__ detecta la ruta actual del archivo.
+        // dirname(__DIR__, 2) nos sube 2 niveles hacia atrás (sale de 'admin' y sale de 'php')
+        // y luego concatenamos la carpeta '/Image/' con su slash final.
+        $directorio_destino = dirname(__DIR__, 2) . '/Image/';
+        
         $archivo_temporal = $_FILES['imagen']['tmp_name'];
         
         // 🟢 2. Definir la RUTA ABSOLUTA SEGURA (Cambia 'Proyecto_Web' si tu carpeta tiene otro nombre)
