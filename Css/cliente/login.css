@@ -1,0 +1,24 @@
+.bg-beige {
+    background-color: #fdf6ec;
+}
+
+.text-orange {
+    color: #f28c28;
+}
+
+.btn-orange {
+    background-color: #f28c28;
+    color: #fff;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-orange:hover {
+    background-color: #e67c1f;
+}
+
+.login-card {
+    border-radius: 12px;
+    max-width: 400px;
+    width: 100%;
+}

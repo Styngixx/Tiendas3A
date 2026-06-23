@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../../Css/cliente/contact.css">
+    <title>Contacto</title>
+</head>
+
+<body class="body">
+    <div class="contenido">
+        <div class="banner">
+            <h2 class="titulo-contacto">ÚNETE A NUESTRO EQUIPO</h2>
+            <p>Nosotros en Tienda de Ahorro 3A estamos siempre en busca de personas apasionadas y comprometidas que
+                quieran formar parte de nuestro equipo. Si te interesa trabajar con nosotros, envíanos tu CV a nuestro
+                correo.
+            </p>
+            <img src="../../Image/nosotros2.jpg" alt="TIENDAS DE AHORRO 3A">
+        </div>
+
+        <h2 class="titulo-categorias">Sedes de Trabajo</h2>
+
+        <table class="tabla-sedes">
+            <thead>
+                <tr>
+                    <th>Sede</th>
+                    <th>Dirección</th>
+                    <th>Contacto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Norte</td>
+                    <td>Av. Los Olivos 123</td>
+                    <td>norte@3amarket.pe</td>
+                </tr>
+                <tr>
+                    <td>Centro</td>
+                    <td>Jr. Lima 456</td>
+                    <td>centro@3amarket.pe</td>
+                </tr>
+                <tr>
+                    <td>Sur</td>
+                    <td>Av. Pachacútec 789</td>
+                    <td>sur@3amarket.pe</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+        <h1>FORMULARIO DE EMPLEO</h1>
+
+        <form method="post" action="">
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" name="num1" id="nombre">
+
+            <p>
+                <label for="numero">Número:</label>
+                <input type="text" name="num2" id="numero">
+            <p>
+
+            <p>
+                <label for="correo">Correo:</label>
+                <input type="text" name="num3" id="correo">
+            <p>
+
+                <br><br>
+
+                SELECCIONAR EL DISTRITO DE RESIDENCIA:
+            <p>
+                <input type="radio" name="c2" value="Lurin" id="lurin">
+                <label for="lurin">Lurin</label>
+            </p>
+            <p>
+                <input type="radio" name="c2" value="VES" id="ves">
+                <label for="ves">Villa El Salvador</label>
+            </p>
+            <p>
+                <input type="radio" name="c2" value="SJM" id="sjm">
+                <label for="sjm">San Juan de Miraflores</label>
+            </p>
+            <p>
+                <input type="radio" name="c2" value="VMT" id="vmt">
+                <label for="vmt">Villa María del Triunfo</label>
+            </p>
+
+            <br><br>
+
+            SELECCIONAR EL GRADO INSTRUCCIÓN:
+            <p>
+                <input type="radio" name="opc" value="1" id="nivel_0">
+                <label for="nivel_0">Sin nivel educativo</label>
+            <p>
+            <p>
+                <input type="radio" name="opc" value="2" id="nivel_1">
+                <label for="nivel_1">Primaria incompleta/completa</label>
+            <p>
+            <p>
+                <input type="radio" name="opc" value="3" id="nivel_2">
+                <label for="nivel_2">Secundaria incompleta/completa</label>
+            <p>
+            <p>
+                <input type="radio" name="opc" value="4" id="nivel_3">
+                <label for="nivel_3">Edcuación superior incompleta/completa</label>
+            <p>
+
+                <br><br>
+
+                SELECCIONAR SU TIPO DE DOCUMENTO DE IDENTIDAD:
+            <p>
+                <select name="xd">
+                    <option value="1">DNI</option>
+                    <option value="2">Pasaporte</option>
+                    <option value="3">Carné de Extranjería</option>
+                </select>
+            <p>
+            <p>
+                <label for="nro_doc">Nro Documento:</label>
+                <input type="text" name="nm3" id="nro_doc">
+            <p>
+
+                <br>
+                <hr>
+                <br>
+
+                <input type="submit" value="ENVIAR">
+                <input type="reset" value="BORRAR">
+
+                <br><br>
+
+                <a class="boton-volver" href="../index.php">Volver a Principal</a>
+
+        </form>
+    </div>
+
+    <script src="../../Js/form.js"></script>
+
+</body>
+
+</html>
